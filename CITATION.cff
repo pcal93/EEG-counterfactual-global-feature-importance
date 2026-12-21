@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "EEG counterfactual global feature importance: code of the paper"
+type: software
+license: MIT
+authors:
+  - family-names: Alfeo
+    given-names: Antonio Luca
+  - family-names: Catrambone
+    given-names: Vincenzo
+  - family-names: Calabrese
+    given-names: Pietro
+  - family-names: Cimino
+    given-names: Mario G. C. A.
+  - family-names: Valenza
+    given-names: Gaetano
+  - family-names: Citi
+    given-names: Luca
+preferred-citation:
+  type: article
+  title: "A Model-agnostic Counterfactual-Based Global Feature Importance Measure for EEG-Based Explainable AI Models"
+  journal: "Biomedical Signal Processing and Control"
+  authors:
+    - family-names: Alfeo
+      given-names: Antonio Luca
+    - family-names: Catrambone
+      given-names: Vincenzo
+    - family-names: Calabrese
+      given-names: Pietro
+    - family-names: Cimino
+      given-names: Mario G. C. A.
+    - family-names: Valenza
+      given-names: Gaetano
+    - family-names: Citi
+      given-names: Luca
+  # add year, volume, pages and doi on publication

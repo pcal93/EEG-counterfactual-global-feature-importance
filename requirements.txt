@@ -1,0 +1,15 @@
+# Tested with Python 3.13, numpy 2.5, pandas 2.3 and 3.1, scikit-learn 1.9,
+# scipy 1.18, shap 0.54, sage-importance 0.0.6, dice-ml 0.12, matplotlib 3.11.
+
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.0          # StratifiedGroupKFold
+scipy>=1.9
+openpyxl>=3.1
+matplotlib>=3.6
+gower>=0.1.2               # imported by BoCSoR
+
+# compared methods
+shap>=0.41
+sage-importance>=0.0.5     # SAGE (https://github.com/iancovert/sage)
+dice-ml>=0.11              # DiCE, only with --dice
